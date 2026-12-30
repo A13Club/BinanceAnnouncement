@@ -1,0 +1,25 @@
+# Binance Earn Yield Arena: Earn Up to 35% APR With This Week’s New Limited-Time Offers! (2026-12-30)
+
+This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. 
+Fellow Binancians, 
+Binance Earn presents to you new offers that are newly added to Yield Arena this week. Stay tuned for more campaigns in Yield Arena to earn rewards from Simple Earn, ETH Staking, SOL Staking, Dual Investment, Featured ETF and more.
+Earn Spotlight Limited-Time Offers 
+USDe:Eligible users who hold at least 0.01 USDe for 24 hours can enjoy 4.75% APR rewards from 2027-01-01 00:00 (UTC) to 2027-01-07 23:59 (UTC). Featured ETF:New ETF users who subscribe to any of the 8 Selected ETFs under Featured ETF by 2027-01-19 23:59 (UTC) can receive an additional 10% APR boost, with a maximum eligible net subscription amount of $2,000. Learn more here.Selected ETFs List: SGOV, SHV, BOXX, USFR, JAAA, SCHD, IVV and QQQ. 
+ProductOfferingsDurationAPRMin. Subscription Limit per UserMax. Subscription Limit per User Flexible ProductsUSDTFlexibleReal-Time APR (Approximately 1.5%)+3% Bonus Tiered APR(Tier 0 - 200 USDT)0.01 USDTUnlimitedUSDCFlexibleReal-Time APR (Approximately 2%)+3% Bonus Tiered APR(Tier 0 - 5,000 USDC)0.01 USDC300,000,000 USDCETHFlexibleReal-Time APR (Approximately 0.75%)+0.1% Bonus Tiered APR(Tier 0 - 0.2 ETH)0.002 ETHUnlimited                                                               VTHOFlexibleReal-Time APR (Approximately 35%)10 VTHO90,000,000 VTHOLocked ProductsBNB90 Days0.3%+Airdrop Rewards (where applicable)0.05 BNB1,000,000 BNBATOM90 Days9.1%0.1 ATOM1,000,000 ATOMSSV90 Days12% (ETH Rewards)1 SSV2,000,000 SSVMON90 Days3%+Boost APR Approximately 50.93%100 MON50,000,000 MONRWUSDRWUSDFlexible3.8%0.1 RWUSD15,000,000 RWUSDETH StakingETHFlexibleDynamic APR(Up to 2.1%)0.0001 ETHUnlimitedSOL StakingSOLFlexibleDynamic APR(Up to 4.8%)0.01 SOLUnlimitedDual InvestmentBTCMultiple Settlement Dates15% or more0.00001 BTC200 BTC per SubscriptionETHMultiple Settlement Dates15% or more0.0001 ETH4,000 ETH per Subscription
+Check Out All Binance Earn Opportunities!
+Please Note:
+Flexible and Locked ProductsBinance reserves the right to adjust APRs at any time without prior notice.Offers are available on a first-come, first-served basis. Once subscribed, users can view their assets by going to Assets > Earn.Users may choose to redeem their assets in advance in Simple Earn Locked Products. After choosing early redemption, the principal will be returned to their Spot Accounts, and the distributed interest will be deducted from the refunded principal. It may take up to 72 hours to receive the tokens. However, in the case of exceptional circumstances the return of such assets may be delayed further. Please see our terms and risk warning for more details.Users will automatically receive rewards from ongoing Launchpools and airdropped tokens via HODLer Airdrops when they hold BNB Flexible Products and/or BNB Locked Products positions. Refer to this announcement for more information.Users may also accrue scores and qualify for Megadrop rewards with active BNB Locked Products positions. For more details, please refer to the FAQ. 
+**********
+About Simple Earn
+Simple Earn products provide a simple and effortless way to earn rewards through either flexible or locked terms – designed for steady, passive rewards. Learn more here. 
+About Advanced Earn
+Advanced Earn products offer higher potential returns through advanced strategies such as Dual Investment, Discount Buy, and more — designed for users seeking enhanced yields with higher risk tolerance. Learn more here.
+About Featured ETF
+Featured ETF is a dedicated shelf on Binance Earn that offers a curated selection of listed ETFs focused on cash management, diversified growth, and sector & themes, such as short-term U.S. Treasury ETFs, and U.S. and international equity ETFs. Learn more here.
+**********
+Note: There may be discrepancies between this original content in English and any translated versions. Please refer to the original English version for the most accurate information, in case any discrepancies arise. 
+Thank you for your support!
+Binance Team
+2026-12-30
+Disclaimers: 
+APR rewards are distributed from Binance’s own funds, and are determined based on the assessment and evaluation of prevailing market conditions. This Promotion is not associated with the issuer of USDT/USDC in any manner.USDC is an e-money token issued by Circle Internet Financial Europe SAS (https://www.circle.com/). USDC’s whitepaper is available here. You may contact Circle using the following contact information: +33(1)59000130 and EEA-Customer-Support@circle.com. Holders of USDC have a legal claim against Circle SAS as the EU issuer of USDC. These holders are entitled to request redemption of their USDC from Circle SAS. Such redemption will be made at any time and at par value.For clarity, references to “U” , “ USD1” in the content above are not direct acronyms of the “United States Dollar” fiat currency unless otherwise specified.
